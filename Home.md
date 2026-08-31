@@ -1,6 +1,6 @@
 #taller diagrama de clases
-## diagramas
-aqui van los diagramas
+## contexto
+aqui va el contexto
 
 ##integrantes
 | codigo     | nombre                      |
