@@ -1,2 +1,2 @@
-# Diagrama Robot
+# Diagramas
 [Diagrama](Robot)
