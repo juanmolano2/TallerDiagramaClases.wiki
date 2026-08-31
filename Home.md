@@ -3,6 +3,6 @@
 aqui va el contexto
 
 ##integrantes
-| codigo | nombre      |
-| -------| ----------- |
-| 123456 | pepe le pew |
+| codigo     | nombre                      |
+| -------    | --------------------------- |
+| 2220232008 | Juan Esteban Molano Polanco |
