@@ -1,2 +1,3 @@
 # Diagramas
-[Diagrama Robot](Robot)
+- [Diagrama Robot](Robot)
+- [Diagrama tienda ](tienda)
