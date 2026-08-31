@@ -6,3 +6,4 @@ aqui va el contexto
 | codigo     | nombre                      |
 | -------    | --------------------------- |
 | 2220232008 | Juan Esteban Molano Polanco |
+|2220232030  |juan Pablo Chacón Moreno     |
