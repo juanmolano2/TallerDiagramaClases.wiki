@@ -1,2 +1,2 @@
 # Diagramas
-[Diagrama](Robot)
+[Diagrama Robot](Robot)
